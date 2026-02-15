@@ -1,0 +1,14 @@
+ +-+-+ +-+-+-+-+ +-+-+-+-+-+
+ |M S| |H e l p| |P a n e l|
+ +-+-+ +-+-+-+-+ +-+-+-+-+-+
++-----------------------------------------------------------------------+
+|Commands:								|
+|									|
+| help		| Print this help panel					|
+| sysinfo	| Get system info					|
+| shell		| Spawn a cmd						|
+| exit		| Close tcp connection					|
+| remove	| Remove all persistence from the infected machine	|
++-----------------------------------------------------------------------+
+
+
